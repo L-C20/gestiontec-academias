@@ -20,6 +20,7 @@ const tiposEvaluacionRoutes = require('./routes/admin/tiposEvaluacion.routes');
 const evaluacionesRoutes = require('./routes/admin/evaluaciones.routes');
 const habilitacionRoutes = require('./routes/admin/habilitacion.routes');
 const superadminRoutes = require('./routes/superadmin/academias.routes');
+const integracionRoutes = require('./routes/integracion');
 
 const app = express();
 
@@ -34,6 +35,7 @@ app.get('/health', async (req, res) => {
 
 app.use('/auth', authRoutes);
 app.use('/superadmin', superadminRoutes);
+app.use('/integracion', integracionRoutes);
 app.use('/admin/disciplinas', disciplinasRoutes);
 app.use('/admin/cursos', cursosRoutes);
 app.use('/admin/niveles', nivelesRoutes);
